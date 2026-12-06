@@ -1,21 +1,46 @@
 {
- "updated": "2026-11-29T14:11:41Z",
+ "updated": "2026-12-06T14:22:21Z",
  "source": "Forex Factory (impact High, USD)",
  "events": [
   {
-   "t": "2026-12-04T13:30:00Z",
-   "n": "Average Hourly Earnings m/m",
-   "k": "Macro"
+   "t": "2026-12-09T19:00:00Z",
+   "n": "FOMC Economic Projections",
+   "k": "Fed"
   },
   {
-   "t": "2026-12-04T13:30:00Z",
-   "n": "Non-Farm Employment Change",
-   "k": "Emploi"
+   "t": "2026-12-09T19:00:00Z",
+   "n": "FOMC Statement",
+   "k": "Fed"
   },
   {
-   "t": "2026-12-04T13:30:00Z",
-   "n": "Unemployment Rate",
-   "k": "Emploi"
+   "t": "2026-12-09T19:00:00Z",
+   "n": "Federal Funds Rate",
+   "k": "Fed"
+  },
+  {
+   "t": "2026-12-09T19:30:00Z",
+   "n": "FOMC Press Conference",
+   "k": "Fed"
+  },
+  {
+   "t": "2026-12-10T13:30:00Z",
+   "n": "CPI m/m",
+   "k": "Inflation"
+  },
+  {
+   "t": "2026-12-10T13:30:00Z",
+   "n": "CPI y/y",
+   "k": "Inflation"
+  },
+  {
+   "t": "2026-12-10T13:30:00Z",
+   "n": "Core CPI m/m",
+   "k": "Inflation"
+  },
+  {
+   "t": "2026-12-10T13:30:00Z",
+   "n": "Core CPI y/y",
+   "k": "Inflation"
   }
  ]
 }
