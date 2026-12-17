@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-13T19:53:16Z",
+ "updated": "2026-12-17T17:54:50Z",
  "source": "Forex Factory (impact High, USD)",
  "events": [
-  {
-   "t": "2026-12-15T13:30:00Z",
-   "n": "Core PPI m/m",
-   "k": "Inflation"
-  },
-  {
-   "t": "2026-12-15T13:30:00Z",
-   "n": "PPI m/m",
-   "k": "Inflation"
-  },
   {
    "t": "2026-12-16T13:30:00Z",
    "n": "Core Retail Sales m/m",
