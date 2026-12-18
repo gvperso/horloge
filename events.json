@@ -1,16 +1,5 @@
 {
- "updated": "2026-12-17T17:54:50Z",
+ "updated": "2026-12-18T17:42:32Z",
  "source": "Forex Factory (impact High, USD)",
- "events": [
-  {
-   "t": "2026-12-16T13:30:00Z",
-   "n": "Core Retail Sales m/m",
-   "k": "Conso"
-  },
-  {
-   "t": "2026-12-16T13:30:00Z",
-   "n": "Retail Sales m/m",
-   "k": "Conso"
-  }
- ]
+ "events": []
 }
