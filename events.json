@@ -1,11 +1,5 @@
 {
- "updated": "2026-12-27T11:45:40Z",
+ "updated": "2027-01-01T19:50:32Z",
  "source": "Forex Factory (impact High, USD)",
- "events": [
-  {
-   "t": "2026-12-30T19:00:00Z",
-   "n": "FOMC Meeting Minutes",
-   "k": "Fed"
-  }
- ]
+ "events": []
 }
